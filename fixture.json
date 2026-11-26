@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "events": [
+    {
+      "id": "S01",
+      "organization": "training",
+      "kind": "cache_stamp"
+    },
+    {
+      "id": "S02",
+      "organization": "training",
+      "kind": "revocation_scope"
+    },
+    {
+      "id": "S03",
+      "organization": "training",
+      "kind": "max_staleness"
+    }
+  ]
+}
